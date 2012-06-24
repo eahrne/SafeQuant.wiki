@@ -46,7 +46,7 @@ Install required R libraries
 ###  **.RData file**
 Import data structures created by SafeQuant into R.
 
-load("C:/Users/data/SafeQuant_Analysis.RData") 
+R> load("C:/Users/data/SafeQuant_Analysis.RData") 
 
 Contains the following objects:
 * GROUPEDNORMINTDATA
