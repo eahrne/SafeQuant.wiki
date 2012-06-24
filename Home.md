@@ -25,5 +25,20 @@ Install required R libraries
 
 ###  **Graphics**
 
+![intensity distribution related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/rawIntDistrib.jpg)
+
+![identification score related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/scoreDistrib.jpg)
+
+![intensity correlation](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/pairs.jpg)
+
+![mass error vs. score  plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/massDiff.jpg)
+
+![experimental design plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/expDesign.jpg)
+
+![DE vs. FDR plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/deFDR.jpg)
+
+![CV bar plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cvs.jpg)
+
 ![volcano plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/volcano.jpg)
 
+![hierarchical clustering plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cluster.jpg)
