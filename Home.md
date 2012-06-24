@@ -44,11 +44,11 @@ Install required R libraries
 ![DE vs. FDR plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/deFDR.jpg)
 
 ###  **.RData file**
-
 Import data structures created by SafeQuant into R.
-load("C:/Users/data/SafeQuant_Analysis.RData") 
-Contains the following objects:
 
+load("C:/Users/data/SafeQuant_Analysis.RData") 
+
+Contains the following objects:
 * GROUPEDNORMINTDATA
 * MEDIANNORMINTDATA
 * RATIOSMEDIANNORMINTPERCOND
