@@ -21,6 +21,8 @@ Install required R libraries
 
 ## Output files
 
+### Spread sheet (.csv)
+
 ###  **Graphics**
 
 
