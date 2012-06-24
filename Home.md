@@ -21,7 +21,7 @@ Install required R libraries
 
 ## Output files
 
-# **Graphics**
+###  **Graphics**
 
 
 
