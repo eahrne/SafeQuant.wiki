@@ -19,5 +19,9 @@ Install required R libraries
 
 ## Using the tool
 
+## Output files
+
+# **Graphics**
+
 
 
