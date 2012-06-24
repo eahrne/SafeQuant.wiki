@@ -25,6 +25,5 @@ Install required R libraries
 
 ###  **Graphics**
 
-![volcano plot](https://github.com/eahrne/SafeQuant/blob/v1.0.1/wiki/resources/volcano.jpg)
-
+![volcano plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/volcano.jpg)
 
