@@ -25,9 +25,11 @@ Install required R libraries
 
 SafeQuant is executed from the command line and consists of two separate modules designed to post-process (1) peptide level Progenesis exports (peptideAnalysis.R)  and (2) protein level Progenesis exports. Both tools have very similar functionality, where the the peptide level analysis include some additional features with respect to the protein level analysis.
 
-Below follows a brief guide on how to perform a peptide level analysis of differentially expressed proteins. A couple of Test datasets are available in the ./SafeQuant/PeptidesSQAnalysis_( or ProteinsSQAnalysis)_/tesData/ folder.
+Below follows a brief guide on how to perform a peptide level analysis of differentially expressed proteins. A couple of Test datasets are available in the ./SafeQuant/PeptidesSQAnalysis/tesData/ folder.
 
 1) Complete an Progenesis LC-MS analysis workflow. Generate spreadsheet (.csv) of Progenesis results. File -> Export Feature Data .. -> (keep default check-box selection (Imoprtant!)  
+
+(When performing a protein level analysis File -> Export Protein Measurements .. (Default Selection!) )
 
 2) Open shell and navigate to the SafeQuant installation folder.
 
