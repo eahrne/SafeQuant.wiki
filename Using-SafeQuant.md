@@ -23,13 +23,13 @@ Install required R libraries
 
 SafeQuant is executed from the command line and consists of two separate modules designed to post-process (1) peptide level Progenesis exports (peptideAnalysis.R)  and (2) protein level Progenesis exports. Both tools have very similar functionality, where the the peptide level analysis include some additional features with respect to the protein level analysis.
 
-Below follows a brief guide on how to perform a peptide level analysis of differentially expressed proteins. A couple of Test datasets are available in the ./SafeQuant/PeptidesSQAnalysis/tesData/ folder.
+Below follows a brief guide on how to perform a peptide level analysis of differentially expressed proteins. A couple of Test datasets are available in the ./SafeQuant/PeptidesSQAnalysis/tesData/ directory.
 
 1) Complete an Progenesis LC-MS analysis workflow. Generate spreadsheet (.csv) of Progenesis results. File -> Export Feature Data .. -> (keep default check-box selection (Imoprtant!)  
 
 (When performing a protein level analysis, File -> Export Protein Measurements .. (Default Selection!) )
 
-2) Open shell and navigate to the SafeQuant installation folder.
+2) Open shell and navigate to the SafeQuant installation directory.
 
 **erikahrne$ cd /Users/user/mytools/SafeQuant/**   
 
@@ -151,7 +151,7 @@ Peptide expression ratios are calculated as the intensity ratios of triplicate m
 
 **TIP !!!**
 
-Processing large peptide level input files can be slow, it may be meaningful to filter out features not annotated with a peptides sequence, prior to SafeQuant analysis. The perl script filterLargeProgenesisPeptideFile.pl ( available in the ./SafeQuant/script/ folder) can be used for this purpose. 
+Processing large peptide level input files can be slow, it may be meaningful to filter out features not annotated with a peptides sequence, prior to SafeQuant analysis. The perl script filterLargeProgenesisPeptideFile.pl ( available in the ./SafeQuant/script/ directory) can be used for this purpose. 
 
 **erikahrne$ perl filterLargeProgenesisPeptideFile.pl largeFile.csv**
 
