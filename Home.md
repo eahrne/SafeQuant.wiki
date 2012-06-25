@@ -123,7 +123,7 @@ options:
 		Show this help message and exit
  
 
-Further explanation of some of the user options
+5) Further explanation of some of the user options:
 
 Data filtering
 The user has several options for data filtering:
@@ -151,19 +151,26 @@ Peptide expression ratios are calculated as the intensity ratios of triplicate m
 
 ## Output files
 
-### Spread sheet (.csv)
-
 ###  **Graphics**
+The .pdf file contains various graphics visualizing global differences between sample conditions, including:
 
 ![experimental design plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/expDesign.jpg)
 
+An overview of the experimental design. The user specified control condition is underlined.
+
 ![identification score related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/scoreDistrib.jpg)
 
+Peptide Identification Score related plots. 
+
 ![mass error vs. score  plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/massDiff.jpg)
+
+Precursor Mass Error (in ppm) vs. target decoy peptide identification score distributions. The blue line indicates the user specified mass error cut-off. 
 
 ![intensity distribution related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/rawIntDistrib.jpg)
 
 ![intensity correlation](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/pairs.jpg)
+
+
 
 ![CV bar plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cvs.jpg)
 
@@ -172,6 +179,10 @@ Peptide expression ratios are calculated as the intensity ratios of triplicate m
 ![hierarchical clustering plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cluster.jpg)
 
 ![DE vs. FDR plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/deFDR.jpg)
+
+### Spread sheet (.csv)
+
+The exported .csv file contains all data underlying the plots listed in the .pdf file e.g. ratios and q-values per peptide mapped to its protein origin. Data columns are tab-delimitated and can be explored using e.g. Microsoft Excel or Open Office Calc.
 
 ###  **.RData file**
 Import data structures created by SafeQuant into R.
