@@ -123,7 +123,31 @@ options:
 		Show this help message and exit
  
 
+Further explanation of some of the user options
 
+Data filtering
+The user has several options for data filtering:
+
+I) Peptide level FDR cutoff.
+Provided that the Progenesis .csv export file includes decoy entries, spurious peptide identification can be filtered out based on a peptide level FDR cutoff specified by the user (-f option default 0.01) 
+
+II) Protein Accession filter
+The user can choose to focus the DE analysis on peptides belonging to a certain group of Proteins or carrying a defined Post-Translational Modification (e.g. Phosphorylation) (-a and –t options)
+
+III) Precursor Mass Error Filter (peptide analysis specific option)
+The user can choose to exclude all peptide identifications with a precursor mass error exceeding a set threshold (-m option, default 10 ppm)
+
+Data normalization
+After the initial data filtering steps and replacement of missing intensity values the data is normalized i.e. the total intensity sum of all peptide features is scaled to be equal for all samples.
+
+Missing peptide intensity values can be replaced by a user-defined intensity (-n option default 100).  
+
+Analysis of Differential Expression
+Feature intensities are summed per unique peptide sequence. Modified and non-modified variants of the same peptide are treated as separate peptide entries. 
+
+Peptide expression ratios are calculated as the intensity ratios of triplicate medians. Each expression ratio is associated with a *q-value (p-value adjusted for multiple testing)
+
+*a modified t-statistic is calculated using the [empirical Bayes method, Smyth (2004)](http://www.ncbi.nlm.nih.gov/pubmed/16646809), and subsequently adjusted for multiple testing using the [Benjamin & Hochberg (1995)](http://www.jstor.org/stable/2346101) method.   
 
 ## Output files
 
