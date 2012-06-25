@@ -201,7 +201,7 @@ The number of up/down regulated peptides/proteins as a function of q-value cut-o
 
 ### Spread sheet (.csv)
 
-The exported .csv file contains all data underlying the plots listed in the .pdf file e.g. ratios and q-values per peptide mapped to its protein origin. Data columns are tab-delimitated and can be explored using e.g. Microsoft Excel or Open Office Calc.
+The exported .csv file contains all data underlying the plots listed in the .pdf file e.g. median ratios and q-values per peptide/protein and condition comparison. Data columns are tab-delimitated and can be explored using e.g. Microsoft Excel or Open Office Calc.
 
 ###  **.RData file**
 Import data structures created by SafeQuant into R.
