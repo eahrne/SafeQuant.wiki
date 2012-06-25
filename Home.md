@@ -180,7 +180,7 @@ The Coefficient of Variance distributions per condition.
 
 ![volcano plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/volcano.jpg)
 
-A Volcano plot displaying the log ratio and log q-value for all compared conditions. The color coding the maximum Coefficient of Variance per peptide/protein.	
+A Volcano plot displaying the log2 ratio and  -log10 q-value for all compared conditions. The color coding the maximum Coefficient of Variance per peptide/protein.	
 
 ![hierarchical clustering plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cluster.jpg)
 
