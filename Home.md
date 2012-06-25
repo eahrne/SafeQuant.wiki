@@ -160,7 +160,7 @@ An overview of the experimental design. The user specified control condition is 
 
 ![identification score related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/scoreDistrib.jpg)
 
-Peptide Identification Score related plots. 
+Peptide/Protein Identification Score related plots. 
 
 ![mass error vs. score  plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/massDiff.jpg)
 
@@ -168,17 +168,27 @@ Precursor Mass Error (in ppm) vs. target decoy peptide identification score dist
 
 ![intensity distribution related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/rawIntDistrib.jpg)
 
+The log raw intensity distributions per condition/sample (upper plot) and the raw intensity sum per sample (lower plot).
+
 ![intensity correlation](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/pairs.jpg)
 
-
+Peptide intensity correlation log-log plots, per sample and per condition.
 
 ![CV bar plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cvs.jpg)
 
+The Coefficient of Variance distributions per condition.
+
 ![volcano plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/volcano.jpg)
+
+A Volcano plot displaying the log ratio and log q-value for all compared conditions. The color coding the maximum Coefficient of Variance per peptide/protein.	
 
 ![hierarchical clustering plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cluster.jpg)
 
+A Hierarchical Clustering Heat map showing the global similarity with respect to measured peptide feature intensities, for of all analyzed samples. Peptide/Protein intensities are normalized by the maximum intensity sample.
+
 ![DE vs. FDR plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/deFDR.jpg)
+
+The number of up/down regulated peptides/proteins as a function of q-value cut-off.
 
 ### Spread sheet (.csv)
 
