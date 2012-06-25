@@ -8,8 +8,12 @@ SafeQuant allows for statistical validation of differentially expressed (DE) pro
 The analysis requires LC-MS runs from biological triplicate samples, per condition, aligned using Progenesis LC-MS
 (NonLinear Dynamics). 
 
+For each peptide/protein (identified using a database search tool such as Mascot, Sequest or X!Tandem) an expression ratio is calculated based on the median feature intensity of the biological triplicate samples. Each ratio is subjected to statistical validation accounting for the variation of peptide intensities per condition, as well as the total number of detected features (adjustment for multiple testing). The SafeQuant analysis output provide numerous graphics to visualize global differences between sample conditions as well as a spreadsheet, listing DE peptides at fixed False Discovery Rates (FDR).   
+
 ## Getting started
 [Download](https://github.com/eahrne/SafeQuant/downloads) the latest version of SafeQuant.
+
+Install R, [‘The R Project for Statistical Computing’](http://www.r-project.org/)
 
 Install required R libraries
 * limma
@@ -29,7 +33,15 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 
 **erikahrne$ cd /Users/user/mytools/SafeQuant/**   
 
-3) Display options
+3) Execute analysis with default options
+
+erikahrne$ ./PeptidesSQAnalysis/peptideAnalysis.R -i PeptidesSQAnalysis/testData/peptides1.csv -o PeptidesSQAnalysis/out/
+
+-i path to input file
+-o path to output directory
+-l output file label
+
+4) Display options
 
 **./PeptidesSQAnalysis/peptideAnalysis.R -h**
 
@@ -111,9 +123,7 @@ options:
 		Show this help message and exit
  
 
-4) Execute analysis with default options
 
-erikahrne$ ./PeptidesSQAnalysis/peptideAnalysis.R -i PeptidesSQAnalysis/testData/peptides1.csv -o PeptidesSQAnalysis/out/
 
 ## Output files
 
