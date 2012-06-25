@@ -149,7 +149,13 @@ Feature intensities are summed per unique peptide sequence. Modified and non-mod
 
 Peptide expression ratios are calculated as the intensity ratios of triplicate medians. Each expression ratio is associated with a *q-value (p-value adjusted for multiple testing)
 
-*a modified t-statistic is calculated using the [empirical Bayes method, Smyth (2004)](http://www.ncbi.nlm.nih.gov/pubmed/16646809), and subsequently adjusted for multiple testing using the [Benjamin & Hochberg (1995)](http://www.jstor.org/stable/2346101) method.   
+*a modified t-statistic is calculated using the [empirical Bayes method, Smyth (2004)](http://www.ncbi.nlm.nih.gov/pubmed/16646809), and subsequently adjusted for multiple testing using the [Benjamin & Hochberg (1995)](http://www.jstor.org/stable/2346101) method. 
+
+**TIP**
+Processing large peptide level input files can be slow, it may be meaningful to filter out features not annotated with a peptides sequence, prior to SafeQuant analysis. The perl script filterLargeProgenesisPeptideFile.pl ( available in the ./SafeQuant/script/ folder) can be used for this purpose. 
+
+erikahrne$ perl filterLargeProgenesisPeptideFile.pl largeFile.csv
+
 
 ## Output files
 
