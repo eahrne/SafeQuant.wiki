@@ -8,7 +8,7 @@ SafeQuant allows for statistical validation of differentially expressed (DE) pro
 The analysis requires LC-MS runs from biological triplicate samples, per condition, aligned using Progenesis LC-MS
 (NonLinear Dynamics). 
 
-For each peptide/protein (identified using a database search tool such as Mascot, Sequest or X!Tandem) an expression ratio is calculated based on the median feature intensity of the biological triplicate samples. Each ratio is subjected to statistical validation accounting for the variation of peptide intensities per condition, as well as the total number of detected features (adjustment for multiple testing). The SafeQuant analysis output provide numerous graphics to visualize global differences between sample conditions as well as a spreadsheet, listing DE peptides at fixed False Discovery Rates (FDR).   
+For each peptide/protein (identified using a database search tool such as Mascot, Sequest or X!Tandem) an expression ratio is calculated based on the median feature intensity of the biological triplicate samples. Each ratio is subjected to statistical validation accounting for the variation of peptide intensities per condition, as well as the total number of detected features (adjustment for multiple testing). In addition to a simple spreadsheet export the SafeQuant analysis output provide numerous graphics to visualize global differences between sample conditions.
 
 ## Getting started
 [Download](https://github.com/eahrne/SafeQuant/downloads) the latest version of SafeQuant.
