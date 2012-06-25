@@ -29,7 +29,7 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 
 1) Complete an Progenesis LC-MS analysis workflow. Generate spreadsheet (.csv) of Progenesis results. File -> Export Feature Data .. -> (keep default check-box selection (Imoprtant!)  
 
-(When performing a protein level analysis File -> Export Protein Measurements .. (Default Selection!) )
+(When performing a protein level analysis, File -> Export Protein Measurements .. (Default Selection!) )
 
 2) Open shell and navigate to the SafeQuant installation folder.
 
