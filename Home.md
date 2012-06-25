@@ -52,10 +52,6 @@ options:
 	-a PROTEIN ACCESSION REGEXPR, --proteinAccesionFilter=PROTEIN ACCESSION REGEXPR
 		Filter features by Accession [default .] (all features kept)
 
-	-p NUMBER OF PEPTIDES, --peptidesForQuantCutoff=NUMBER OF PEPTIDES
-		Only include those proteins with have 
-						at least x identified peptides [default 1]
-
 	-c SELECTED CONTROL CONDITION, --controlCondition=SELECTED CONTROL CONDITION
 		Specifiy condition number to be used as control [default 1]
 
