@@ -153,7 +153,7 @@ Peptide expression ratios are calculated as the intensity ratios of triplicate m
 
 Processing large peptide level input files can be slow, it may be meaningful to filter out features not annotated with a peptides sequence, prior to SafeQuant analysis. The perl script filterLargeProgenesisPeptideFile.pl ( available in the ./SafeQuant/script/ directory) can be used for this purpose. 
 
-**erikahrne$ perl filterLargeProgenesisPeptideFile.pl largeFile.csv**
+	erikahrne$ perl filterLargeProgenesisPeptideFile.pl largeFile.csv
 
 
 ## Output files
@@ -204,7 +204,7 @@ The exported .csv file contains all data underlying the plots listed in the .pdf
 ###  **.RData file**
 Import data structures created by SafeQuant into R.
 
-R> load("C:/Users/data/SafeQuant_Analysis.RData") 
+	R> load("C:/Users/data/SafeQuant_Analysis.RData") 
 
 Contains the following objects:
 * GROUPEDNORMINTDATA
