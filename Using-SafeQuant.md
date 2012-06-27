@@ -31,11 +31,11 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 
 2) Open shell and navigate to the SafeQuant installation directory.
 
-	erikahrne$ cd /Users/user/mytools/SafeQuant/   
+	user$ cd /Users/user/mytools/SafeQuant/   
 
 3) Execute analysis with default options
 
-	erikahrne$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -i PeptidesSQAnalysis/testData/peptides1.csv -o PeptidesSQAnalysis/out/
+	user$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -i PeptidesSQAnalysis/testData/peptides1.csv -o PeptidesSQAnalysis/out/
 
 -i path to input file
 -o path to output directory
@@ -43,7 +43,7 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 
 4) Display options
 
-	erikahrne$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -h	
+	user$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -h	
 
 	usage:  usage: SafeQuant 1.0.1 [options]
 
@@ -153,7 +153,7 @@ Peptide expression ratios are calculated as the intensity ratios of triplicate m
 
 Processing large peptide level input files can be slow, it may be meaningful to filter out features not annotated with a peptides sequence, prior to SafeQuant analysis. The perl script filterLargeProgenesisPeptideFile.pl ( available in the ./SafeQuant/script/ directory) can be used for this purpose. 
 
-	erikahrne$ perl filterLargeProgenesisPeptideFile.pl largeFile.csv
+	user$ perl filterLargeProgenesisPeptideFile.pl largeFile.csv
 
 
 ## Output files
