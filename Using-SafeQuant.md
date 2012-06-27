@@ -46,9 +46,9 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 **erikahrne$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -h**
 
 
-usage:  usage: SafeQuant 1.0.1 [options]
+	usage:  usage: SafeQuant 1.0.1 [options]
 
-options:
+	options:
 	
 	-v, --verbose
 		Print extra output [default FALSE]
