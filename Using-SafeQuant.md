@@ -31,11 +31,11 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 
 2) Open shell and navigate to the SafeQuant installation directory.
 
-**erikahrne$ cd /Users/user/mytools/SafeQuant/**   
+	erikahrne$ cd /Users/user/mytools/SafeQuant/   
 
 3) Execute analysis with default options
 
-**erikahrne$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -i PeptidesSQAnalysis/testData/peptides1.csv -o PeptidesSQAnalysis/out/**
+	erikahrne$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -i PeptidesSQAnalysis/testData/peptides1.csv -o PeptidesSQAnalysis/out/
 
 -i path to input file
 -o path to output directory
@@ -43,7 +43,8 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 
 4) Display options
 
-**erikahrne$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -h**
+	erikahrne$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -h	
+
 
 
 	usage:  usage: SafeQuant 1.0.1 [options]
