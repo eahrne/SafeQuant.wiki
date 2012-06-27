@@ -49,6 +49,7 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 usage:  usage: SafeQuant 1.0.1 [options]
 
 options:
+	
 	-v, --verbose
 		Print extra output [default FALSE]
 
