@@ -117,7 +117,7 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 		 protease target aa's [default (Trypsin) KR]
 
 	-y, --test
-		TEST (parse only first 1000 entries)  [default FALSE]
+		TEST [default FALSE]
 
 	-h, --help
 		Show this help message and exit
