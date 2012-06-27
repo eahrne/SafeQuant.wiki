@@ -204,7 +204,7 @@ The exported .csv file contains all data underlying the plots listed in the .pdf
 ###  **.RData file**
 Import data structures created by SafeQuant into R.
 
-	R> load("C:/Users/data/SafeQuant_Analysis.RData") 
+	R> load("C:/User/data/SafeQuant_Analysis.RData") 
 
 Contains the following objects:
 * GROUPEDNORMINTDATA
