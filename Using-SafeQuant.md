@@ -207,6 +207,8 @@ Import data structures created by SafeQuant into R.
 	R> load("C:/User/data/SafeQuant_Analysis.RData") 
 
 Contains the following objects:
+* UNGROUPEDRAWINTDATA
+* GROUPEDRAWINTDATA
 * GROUPEDNORMINTDATA
 * MEDIANNORMINTDATA
 * RATIOSMEDIANNORMINTPERCOND
