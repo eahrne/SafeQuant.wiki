@@ -222,3 +222,4 @@ Contains the following objects:
 ## Publications
 
 * Large-scale quantitative assessment of different in-solution protein digestion protocols reveals superior cleavage efficiency of tandem Lys-C/trypsin proteolysis over trypsin digestion. (2012). Large-scale quantitative assessment of different in-solution protein digestion protocols reveals superior cleavage efficiency of tandem Lys-C/trypsin proteolysis over trypsin digestion. doi:10.1021/pr300273g
+http://pubs.acs.org/doi/abs/10.1021/pr300273g
