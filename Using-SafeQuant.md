@@ -41,6 +41,13 @@ Below follows a brief guide on how to perform a peptide level analysis of differ
 -o path to output directory
 -l output file label
 
+Note that Windows users may have to provide the full path to Rscript
+
+e.g.
+
+	c:\Program Files\R\R-2.14.0\bin\Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -i PeptidesSQAnalysis/testData/peptides1.csv -o PeptidesSQAnalysis/out/
+
+
 4) Display options
 
 	user$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -h	
