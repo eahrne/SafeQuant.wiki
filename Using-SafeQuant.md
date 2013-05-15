@@ -192,15 +192,15 @@ Peptide intensity correlation log-log plots, per sample and per condition.
 
 The Coefficient of Variance distributions per condition.
 
-![volcano plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/volcano.jpg)
+![volcano plot](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/volcano.jpg)
 
 A Volcano plot displaying the log2 ratio and  -log10 q-value for all compared conditions. The color coding the maximum Coefficient of Variance per peptide/protein. The upper left/right squares indicate differentially expressed peptides/proteins in accordance with the user specified ratio and q-value cut-offs.	
 
-![hierarchical clustering plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cluster.jpg)
+![hierarchical clustering plot](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/cluster.jpg)
 
 A Hierarchical Clustering Heat map showing the global similarity with respect to measured peptide feature intensities, for of all analyzed samples. Peptide/Protein intensities are normalized by the maximum intensity sample.
 
-![DE vs. FDR plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/deFDR.jpg)
+![DE vs. FDR plot](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/deFDR.jpg)
 
 The number of up/down regulated peptides/proteins as a function of q-value cut-off.
 
