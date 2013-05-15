@@ -52,7 +52,7 @@ e.g.
 
 	user$ Rscript ./PeptidesSQAnalysis/peptideAnalysis.R -h	
 
-	usage:  usage: SafeQuant 1.0.1 [options]
+	usage:  usage: SafeQuant 1.0.2 [options]
 
 	options:
 	
@@ -168,27 +168,27 @@ Processing large peptide level input files can be slow, it may be meaningful to 
 ###  **Graphics**
 The .pdf file contains various graphics visualizing global differences between sample conditions, including:
 
-![experimental design plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/expDesign.jpg)
+![experimental design plot](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/expDesign.jpg)
 
 An overview of the experimental design. The user specified control condition is underlined.
 
-![identification score related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/scoreDistrib.jpg)
+![identification score related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/scoreDistrib.jpg)
 
 Peptide/Protein Identification Score related plots. 
 
-![mass error vs. score  plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/massDiff.jpg)
+![mass error vs. score  plot](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/massDiff.jpg)
 
 Precursor Mass Error (in ppm) vs. target decoy peptide identification score distributions. The blue line indicates the user specified mass error cut-off. 
 
-![intensity distribution related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/rawIntDistrib.jpg)
+![intensity distribution related plots](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/rawIntDistrib.jpg)
 
 The log raw intensity distributions per condition/sample (upper plot) and the raw intensity sum per sample (lower plot).
 
-![intensity correlation](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/pairs.jpg)
+![intensity correlation](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/pairs.jpg)
 
 Peptide intensity correlation log-log plots, per sample and per condition.
 
-![CV bar plot](https://github.com/eahrne/SafeQuant/raw/v1.0.1/wiki/resources/cvs.jpg)
+![CV bar plot](https://github.com/eahrne/SafeQuant/raw/v1.0.2/wiki/resources/cvs.jpg)
 
 The Coefficient of Variance distributions per condition.
 
